@@ -24,7 +24,8 @@ Level Blueprintとデータのやりとりするには、どうしたらいい�
 このゲームには、得点、残り時間を管理する必要があり、このデータ例にしてをどのように管理しているかを説明したいと思います。
 
 Blueprintの相関図
-![](https://dl.dropboxusercontent.com/u/44243051/UE4/GameState/GameState007.png)
+![](https://dl.dropboxusercontent.com/u/44243051/UE4/GameState/GameState007.png)<br>
+[相関図SVGファイル](https://dl.dropboxusercontent.com/u/44243051/UE4/GameState/BluprintChart.svg)
 
 概略図ですが、これがこのゲームで行っている各Blueprintの相関図になります。<br>
 ゲーム中のデータは、すべてGameStateに集約されます。<br>
@@ -105,3 +106,10 @@ Create Save Game Objectで、SaveGameを作成することができます。<br>
 [Save Game to Slot](https://docs.unrealengine.com/latest/INT/BlueprintAPI/Game/SaveGametoSlot/index.html)<br>
 [Create Save Game Object](https://docs.unrealengine.com/latest/INT/BlueprintAPI/Game/CreateSaveGameObject/index.html)<br>
 [Load Game from Slot](https://docs.unrealengine.com/latest/INT/BlueprintAPI/Game/LoadGamefromSlot/index.html)<br>
+<br>
+<br>
+<br>
+更新履歴<br>
+2015/03/06<br>
+Blueprintの相関図を更新しました。<br>
+Blueprint相関図のSVGファイルへのリンクを追加しました。<br>
