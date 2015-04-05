@@ -286,4 +286,11 @@ BluePrintをコンパイルします。<br>
 いろいろなものを作ってみてください。<br>
 <br>
 <br>
-それでは、楽しいBluePrintライフを！！
+それでは、楽しいBluePrintライフを！！<br>
+<br>
+<br>
+<br>
+参考文献<br>
+[Unreal Engine | 1.2 - Automatic Wall](https://docs.unrealengine.com/latest/JPN/Resources/ContentExamples/Blueprints_Advanced/1_2/index.html)<br>
+[Unreal Engine | 1.3 - Automatic Ring](https://docs.unrealengine.com/latest/JPN/Resources/ContentExamples/Blueprints_Advanced/1_3/index.html)<br>
+Swing Ninja<br>
