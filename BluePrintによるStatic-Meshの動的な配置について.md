@@ -35,7 +35,7 @@ BluePrintsのフォルダを選択して、その中にBluePrintクラスを作�
 <br>
 <br>
 <br>
-作成したBleuPrintの名前は、BP_Arrangementにしました。
+作成したBluePrintの名前は、BP_Arrangementにしました。
 ![](https://dl.dropboxusercontent.com/u/44243051/UE4/BP_Arrangement/UE4BPArrangement04.png)
 <br>
 <br>
@@ -70,8 +70,8 @@ BluePrintをシーンに配置するには、作成したBluePrintをコンテ�
 <br>
 作成したBluePrintのConstruction Scriptのタブを選択します。<br>
 今回作成するBluePrintは、こちらに作成していきます。<br>
-皆さんがいつも作成しているEventGraphとは違うので注意してください。<br>
-このConstruction Scriptは、sｃvレイボタンを押さなくても動作するものになります。<br>
+皆さんがいつも作成しているEvent Graphとは違うので注意してください。<br>
+このConstruction Scriptは、プレイボタンを押さなくても動作するものになります。<br>
 ![](https://dl.dropboxusercontent.com/u/44243051/UE4/BP_Arrangement/UE4BPArrangement09.png)
 <br>
 <br>
